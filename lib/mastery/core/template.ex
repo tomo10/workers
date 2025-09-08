@@ -1,4 +1,7 @@
 defmodule Mastery.Core.Template do
+  @moduledoc """
+  Templates generate questions, and questions are instantiations of those templates
+  """
   defstruct ~w[name category instructions raw compiled generators checker]a
 
   def new(fields) do
